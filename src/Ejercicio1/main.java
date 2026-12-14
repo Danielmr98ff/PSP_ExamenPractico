@@ -13,6 +13,7 @@ public class main {
             System.out.println("No se introdujo ningun numero.");
             scanner.close();
             return;
+
         }
 
         String[] partes = linea.split("\\s+");

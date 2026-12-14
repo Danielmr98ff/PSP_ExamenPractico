@@ -24,6 +24,7 @@ public class AgendaServer {
         } catch (IOException e) {
             System.err.println("Error en el servidor: " + e.getMessage());
         }
+
     }
 
     private static void atenderCliente(Socket socket) {

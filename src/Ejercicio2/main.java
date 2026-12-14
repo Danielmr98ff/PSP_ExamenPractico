@@ -8,5 +8,6 @@ public class main {
             Thread hilo = new Thread(new trabajador("Trabajador " + i, impresora));
             hilo.start();
         }
+
     }
 }

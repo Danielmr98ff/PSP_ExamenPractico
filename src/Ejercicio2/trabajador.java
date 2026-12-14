@@ -7,6 +7,7 @@ class trabajador implements Runnable {
     public trabajador(String nombre, Impresora impresora) {
         this.nombre = nombre;
         this.impresora = impresora;
+
     }
 
     @Override

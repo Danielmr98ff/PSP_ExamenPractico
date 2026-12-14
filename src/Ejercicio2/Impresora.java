@@ -12,6 +12,7 @@ class Impresora {
                 Thread.currentThread().interrupt();
                 return;
             }
+
         }
 
         ocupada = true;

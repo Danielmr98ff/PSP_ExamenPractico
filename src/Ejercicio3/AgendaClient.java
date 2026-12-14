@@ -30,5 +30,6 @@ public class AgendaClient {
         } catch (IOException e) {
             System.err.println("No se pudo conectar con el servidor: " + e.getMessage());
         }
+
     }
 }

@@ -20,6 +20,7 @@ public class Convertidor implements Runnable {
             return "0";
         }
 
+
         boolean negativo = n < 0;
         int valor = Math.abs(n);
         StringBuilder resultado = new StringBuilder();
